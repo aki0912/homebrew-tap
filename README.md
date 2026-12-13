@@ -15,13 +15,16 @@ irodori-ane say "こんにちは。"
 ```sh
 brew update
 brew upgrade aki0912/tap/irodori-ane
+irodori-ane setup
 ```
+
+0.2.0 からの更新では導入済みのモデルを再利用し、共通の復号器（約101 MB）を取得します。v5 だけを使う場合は最後に `irodori-ane setup --model v5` を実行してください。
 
 ## 配布元とライセンス
 
 - [使い方とソースコード](https://github.com/aki0912/irodori-ane)
 - [CLI と SHA-256](https://github.com/aki0912/homebrew-tap/releases)
-- [変換済みモデル](https://github.com/aki0912/irodori-ane/releases/tag/coreml-v4)
+- [変換済みモデル](https://github.com/aki0912/irodori-ane/releases/tag/coreml-v4.1)
 - [出典と各モデルの利用条件](https://github.com/aki0912/irodori-ane/blob/main/licenses/README.md)
 
 プログラムのライセンスは [Apache License 2.0](LICENSE) です。他の人の声を使う場合は、必ず本人の明示的な同意を得てください。
